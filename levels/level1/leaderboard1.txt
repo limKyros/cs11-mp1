@@ -1,4 +1,2 @@
 IRA      28        2
 KYROS    28        2
-KYROS    28        2
-fuck     28        2
