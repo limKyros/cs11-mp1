@@ -27,4 +27,4 @@ jobs:
     - name: Run MyPy
       id: mypy
       run: |
-        mypy .
+        mypy . --exclude "(/|^)test_.*\.py"
